@@ -2066,6 +2066,13 @@
       "text": "幫對方吹頭髮",
       "sortOrder": 30,
       "enabled": true
+    },
+    {
+      "id": "action-005",
+      "categoryId": "action",
+      "text": "自拍",
+      "sortOrder": 44,
+      "enabled": true
     }
   ]
 }
