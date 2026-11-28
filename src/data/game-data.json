@@ -2045,6 +2045,27 @@
       "text": "放風箏",
       "sortOrder": 52,
       "enabled": true
+    },
+    {
+      "id": "teamwork-001",
+      "categoryId": "teamwork",
+      "text": "打羽毛球",
+      "sortOrder": 28,
+      "enabled": true
+    },
+    {
+      "id": "teamwork-003",
+      "categoryId": "teamwork",
+      "text": "猜包剪揼",
+      "sortOrder": 29,
+      "enabled": true
+    },
+    {
+      "id": "teamwork-004",
+      "categoryId": "teamwork",
+      "text": "幫對方吹頭髮",
+      "sortOrder": 30,
+      "enabled": true
     }
   ]
 }
