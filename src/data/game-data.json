@@ -2073,6 +2073,13 @@
       "text": "自拍",
       "sortOrder": 44,
       "enabled": true
+    },
+    {
+      "id": "action-006",
+      "categoryId": "action",
+      "text": "綁鞋帶",
+      "sortOrder": 45,
+      "enabled": true
     }
   ]
 }
